@@ -168,6 +168,7 @@ service:
     manifest: package_manifest.jetson-native.yaml
     config:
       webui_port: 8091
+      webui_scan_topic: /scanner/scan
       # Production localization uses chassis odometry. The timestamped Mid360
       # cloud is deskewed against odom before RTAB-Map consumes it.
       # Use RGB for visual constraints and fuse depth with Mid360 occupancy.
